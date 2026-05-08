@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!-- 1. Set configuration -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.nextReady = window.nextReady || [];
+
+    window.nextConfig = {
+      apiKey: "3ohFNcyzX6ktg4ZFTKuVkvRwHNCIEVqTZmpA8Hk2",
+    };
+  </script>
+
+  <script async src="https://campaigns.apps.29next.com/js/v1/campaign/"></script>
+  <script>
+    window.addEventListener('load', function () {
+      nextCampaign.config({
+        apiKey: "3ohFNcyzX6ktg4ZFTKuVkvRwHNCIEVqTZmpA8Hk2",
+      })
+      nextCampaign.event('page_view', {
+        title: document.title,
+        url: window.location.href
+      });
+    });
+  </script>
+
+</head>
+
+<body>
+  <h1>Next Commerce SDK Example</h1>
+  <p>This is a sample page to demonstrate the integration of the Next Commerce SDK.</p>
+
+  <button data-next-action="add-to-cart" data-next-package-id="1" data-next-quantity="1">
+    Add to Cart
+  </button>
+</body>
+
+</html>
